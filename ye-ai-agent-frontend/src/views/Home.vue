@@ -79,6 +79,7 @@ const navigateTo = (path) => {
 /* 全局样式变量 */
 :root {
   --neon-blue: #00f0ff;
+  --neon-blue-rgb: 0, 240, 255;
   --neon-purple: #9000ff;
   --neon-pink: #ff00d4;
   --cyber-black: #0a0a12;
